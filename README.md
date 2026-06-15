@@ -1,4 +1,4 @@
-**English** | [中文版 README](README_zh.md)
+**English** | [中文版 README](README_zh.md) | [日本語](README_ja.md)
 
 <p align="center">
   <img src="banner.jpg" alt="Loop Engineering Orange Book" width="80%" />

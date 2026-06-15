@@ -1,4 +1,4 @@
-[English](README.md) | **中文版**
+[English](README.md) | **中文版** | [日本語](README_ja.md)
 
 <p align="center">
   <img src="banner.jpg" alt="Loop Engineering 橙皮书" width="80%" />
