@@ -21,8 +21,8 @@
 
 | 版本 | PDF |
 |------|-----|
-| 中文版 | **[PDF 下载](https://github.com/alchaincyf/loop-engineering-orange-book/raw/main/Loop-Engineering橙皮书-v260615.pdf)** |
-| English | **[PDF Download](https://github.com/alchaincyf/loop-engineering-orange-book/raw/main/Loop-Engineering-The-Complete-Guide-v260615.pdf)** |
+| 中文版（v261020） | **[PDF 下载](https://github.com/alchaincyf/loop-engineering-orange-book/raw/main/Loop-Engineering橙皮书-v261020.pdf)** |
+| English（v260615） | **[PDF Download](https://github.com/alchaincyf/loop-engineering-orange-book/raw/main/Loop-Engineering-The-Complete-Guide-v260615.pdf)** |
 
 ## 这本书讲什么
 
@@ -36,7 +36,7 @@
 |------|------|------|
 | 一 · 它是什么 | 定义、一周引爆的来龙去脉、prompt → context → harness → loop 四层栈 | §01–02 |
 | 二 · 它怎么转 | 一个循环的五个动作、搭它需要的六个零件、为什么写代码的 AI 不能给自己打分 | §03–05 |
-| 三 · 它在哪跑、要什么代价 | 三个真实的 loop（Addy 的早间分诊、Stripe 的 Minions、调度的现实），和四笔代价——验证债、理解腐烂、token 失控、认知投降 | §06–07 |
+| 三 · 它在哪跑、要什么代价 | 让循环在你睡觉时跑（Stripe 的 Minions，和调度怎么选），和四笔代价：验证债、理解债、认知投降、token 失控 | §06–07 |
 | 四 · 你怎么开始 | 当工程师而不只是按启动键、今天就搭你的第一个 loop | §08–09 |
 
 <p align="center">
@@ -72,8 +72,13 @@
 
 ## 版本
 
+- **v261020** — 10 月修订（中文）：在 Claude Code 2.1.287 和 Codex CLI 0.163.0 上实测 `/goal`、`/loop`、`/usage`，新增 8 张截图；补上 Anthropic 的官方定义与四类分法、Addy 的《Own the Outer Loop》、token 上限与调度方式对照；几处 6 月版的错误（含一句查无原文、被误挂在 Addy 名下的引文）集中写在致读者的「10月补记」。英文版仍是 v260615。
 - **v260615** — 第一版，在循环工程刚冒出来那一周写成（2026 年 6 月），基于 Addy Osmani 的奠基文和 Claude Code / Codex 官方文档。
 - AI 工具迭代很快，最新信息以各产品官方文档为准。
+
+## 关注花叔
+
+<p align="center"><img src="https://raw.githubusercontent.com/alchaincyf/alchaincyf/main/assets/follow.svg" width="720" alt="关注花叔：公众号「花叔」、B站「花叔v」、小红书「花叔」" /></p>
 
 ## 📚 在线阅读（WorkBuddy）
 
