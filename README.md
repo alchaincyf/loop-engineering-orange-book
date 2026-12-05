@@ -8,6 +8,8 @@
 
 > 橙皮书 (Orange Book) Series · by HuaShu (花叔)
 
+> 📖 **Read Online (Official Web Edition, Chinese — TOC navigation, chapter search & mobile layout):** [Read free on huasheng.ai →](https://www.huasheng.ai/orange-books/loop-engineering/?utm_source=github&utm_medium=readme&utm_campaign=loop-engineering-orange-book)
+
 A plain-language field guide to **loop engineering** — the term that blew up in a single week of June 2026, when [Peter Steinberger](https://x.com/steipete/status/2063697162748260627), Boris Cherny (head of Claude Code at Anthropic), and Google's [Addy Osmani](https://addyosmani.com/blog/loop-engineering/) all pointed at the same shift and gave it a name.
 
 The one-line version: **stop being the person who prompts the agent. Design the system that does it for you.**

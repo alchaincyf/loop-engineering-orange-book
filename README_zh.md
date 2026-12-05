@@ -8,6 +8,8 @@
 
 > 橙皮书系列 · 花叔 著
 
+> 📖 **在线网页版阅读（支持目录跳转、章节检索与移动端排版）**：[在 huasheng.ai 免费阅读全书 →](https://www.huasheng.ai/orange-books/loop-engineering/?utm_source=github&utm_medium=readme&utm_campaign=loop-engineering-orange-book)
+
 一本把 **loop engineering（循环工程）** 一次说清楚的小书。这个词在 2026 年 6 月那一周突然火起来——[Peter Steinberger](https://x.com/steipete/status/2063697162748260627)、Anthropic 管 Claude Code 的 Boris Cherny、Google 的 [Addy Osmani](https://addyosmani.com/blog/loop-engineering/) 几乎同时指向了同一件事，然后给了它名字。
 
 一句话版本：**别再自己一句句指挥 agent 了，去设计一个替你指挥它的系统。**
